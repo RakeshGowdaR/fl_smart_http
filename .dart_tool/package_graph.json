@@ -5,10 +5,9 @@
   "packages": [
     {
       "name": "fl_smart_http",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "dependencies": [
         "connectivity_plus",
-        "encrypt",
         "flutter",
         "hive",
         "hive_flutter",
@@ -57,28 +56,15 @@
     },
     {
       "name": "pointycastle",
-      "version": "3.9.1",
+      "version": "4.0.0",
       "dependencies": [
         "collection",
-        "convert",
-        "js"
-      ]
-    },
-    {
-      "name": "encrypt",
-      "version": "5.0.3",
-      "dependencies": [
-        "args",
-        "asn1lib",
-        "clock",
-        "collection",
-        "crypto",
-        "pointycastle"
+        "convert"
       ]
     },
     {
       "name": "connectivity_plus",
-      "version": "6.1.5",
+      "version": "7.0.0",
       "dependencies": [
         "collection",
         "connectivity_plus_platform_interface",
@@ -219,33 +205,11 @@
       "dependencies": []
     },
     {
-      "name": "js",
-      "version": "0.7.2",
-      "dependencies": []
-    },
-    {
       "name": "convert",
       "version": "3.1.2",
       "dependencies": [
         "typed_data"
       ]
-    },
-    {
-      "name": "crypto",
-      "version": "3.0.7",
-      "dependencies": [
-        "typed_data"
-      ]
-    },
-    {
-      "name": "asn1lib",
-      "version": "1.6.5",
-      "dependencies": []
-    },
-    {
-      "name": "args",
-      "version": "2.7.0",
-      "dependencies": []
     },
     {
       "name": "nm",
@@ -285,6 +249,13 @@
         "path_provider_linux",
         "path_provider_platform_interface",
         "path_provider_windows"
+      ]
+    },
+    {
+      "name": "crypto",
+      "version": "3.0.7",
+      "dependencies": [
+        "typed_data"
       ]
     },
     {
@@ -460,6 +431,11 @@
     {
       "name": "ffi",
       "version": "2.2.0",
+      "dependencies": []
+    },
+    {
+      "name": "args",
+      "version": "2.7.0",
       "dependencies": []
     },
     {

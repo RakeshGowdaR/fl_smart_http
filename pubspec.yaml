@@ -3,7 +3,7 @@ description: >-
   Flutter HTTP client with AES-256-GCM encrypted caching, offline support,
   priority request queue, interceptors, retry back-off, rate limiting,
   and DI support via IFlSmartHttp.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/RakeshGowdaR/fl_smart_http
 repository: https://github.com/RakeshGowdaR/fl_smart_http
 issue_tracker: https://github.com/RakeshGowdaR/fl_smart_http/issues
@@ -18,15 +18,13 @@ topics:
   - offline
 
 # ── Platform support ──────────────────────────────────────────────────────────
-# All Flutter platforms are supported.
-# Note: AES-256 cache encryption is silently disabled on web (no dart:isolate).
+# All native Flutter platforms are supported.
 platforms:
   android:
   ios:
   macos:
   linux:
   windows:
-  web:
 
 # ── Screenshots ───────────────────────────────────────────────────────────────
 # Shown on the pub.dev package page (boosts documentation score).
@@ -50,12 +48,9 @@ dependencies:
   http: ^1.2.1
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-  connectivity_plus: ^6.0.5
-  # Encryption deps — required when FlHttpConfig.enableEncryption is true.
-  # These are regular dependencies (not optional) because pub.dev does not
-  # support conditional dependencies; they add ~350 KB to the app.
-  encrypt: ^5.0.3
-  pointycastle: ^3.9.1
+  connectivity_plus: ^7.0.0
+  # Encryption — AES-256-GCM with PBKDF2 key derivation
+  pointycastle: ^4.0.0
 
 dev_dependencies:
   flutter_test:

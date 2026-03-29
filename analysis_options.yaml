@@ -1,0 +1,40 @@
+# Analysis options for fl_smart_http
+# Balanced settings for pub.dev scoring and code quality
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Treat these as errors
+    missing_return: error
+    missing_required_param: error
+  exclude:
+    - "**/*.g.dart"
+    - "build/**"
+
+linter:
+  rules:
+    # Error prevention
+    - avoid_dynamic_calls
+    - avoid_returning_null_for_future
+    - avoid_slow_async_io
+    - cancel_subscriptions
+    - close_sinks
+    - literal_only_boolean_expressions
+    - throw_in_finally
+    - unnecessary_statements
+
+    # Documentation
+    - public_member_api_docs: false  # Disable to avoid noise
+
+    # Good practices that help pub.dev scoring
+    - always_declare_return_types
+    - annotate_overrides
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_fields
+    - prefer_single_quotes
+    - unawaited_futures
+    - unnecessary_lambdas
+    - use_super_parameters

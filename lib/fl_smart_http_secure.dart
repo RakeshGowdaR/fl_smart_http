@@ -4,15 +4,12 @@
 /// encryption-aware helpers to be available. Both entry points export
 /// the full public API; this file additionally re-exports
 /// [CacheEncryptor], [CacheDecryptionException], and [EncryptionResult]
-/// at the top level for convenience, and documents that you need both
-/// `encrypt: ^5.0.3` and `pointycastle: ^3.9.1` in your `pubspec.yaml`.
+/// at the top level for convenience.
+///
+/// Encryption is handled via `pointycastle` which is bundled with the package.
 ///
 /// ## Setup (encrypted cache)
 /// ```dart
-/// // pubspec.yaml — ensure both optional deps are present:
-/// //   encrypt: ^5.0.3
-/// //   pointycastle: ^3.9.1
-///
 /// import 'package:fl_smart_http/fl_smart_http_secure.dart';
 ///
 /// await FlSmartHttp.init(
@@ -23,7 +20,7 @@
 ///   ),
 /// );
 /// ```
-library fl_smart_http_secure;
+library;
 
 // Re-export everything from the core library
 export 'fl_smart_http.dart';

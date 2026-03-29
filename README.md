@@ -52,10 +52,10 @@ A production-ready Flutter HTTP client with **encrypted caching**, **offline sup
 ```yaml
 # pubspec.yaml
 dependencies:
-  fl_smart_http: ^1.0.0
+  fl_smart_http: ^1.0.1
 ```
 
-`encrypt` and `pointycastle` are bundled — no extra packages needed even when encryption is enabled.
+Encryption is handled via `pointycastle` (bundled) — no extra packages needed.
 
 ---
 
@@ -702,7 +702,8 @@ All fields are optional and have production-safe defaults — only set what you 
 | macOS | ✅ | ✅ | ✅ |
 | Linux | ✅ | ✅ | ✅ |
 | Windows | ✅ | ✅ | ✅ |
-| Web | ✅ | ⚠️ Disabled (Flutter Web does not support `dart:isolate`) | ❌ |
+
+> **Note:** Web platform is not supported due to `dart:isolate` limitations required for encryption.
 
 ---
 

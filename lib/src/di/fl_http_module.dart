@@ -71,7 +71,7 @@
 ///   }
 /// }
 /// ```
-library fl_http_module;
+library;
 
 // This file is intentionally documentation-only.
 // Import 'package:fl_smart_http/fl_smart_http.dart' for the actual API.

@@ -43,8 +43,9 @@ class LoggingInterceptor extends HttpInterceptor {
   @override
   Future<ResponseContext> onResponse(ResponseContext ctx) async {
     _log('← ${ctx.response.statusCode} ${ctx.request.uri}');
-    _log('  Body(${ctx.response.body.length}B): '
-        '${ctx.response.body.length > 500 ? ctx.response.body.substring(0, 500) + "..." : ctx.response.body}');
+    final body = ctx.response.body;
+    final displayBody = body.length > 500 ? '${body.substring(0, 500)}...' : body;
+    _log('  Body(${body.length}B): $displayBody');
     return ctx;
   }
 

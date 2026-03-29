@@ -181,6 +181,7 @@ class FlSmartHttp implements IFlSmartHttp {
   /// );
   /// print('Re-encrypted $migrated entries');
   /// ```
+  @override
   Future<int> rotateEncryptionKey({required String oldKey}) async {
     _assertReady();
     assert(
@@ -1155,7 +1156,9 @@ class FlSmartHttp implements IFlSmartHttp {
 
   static double _pow(double base, int exp) {
     double r = 1;
-    for (int i = 0; i < exp; i++) r *= base;
+    for (int i = 0; i < exp; i++) {
+      r *= base;
+    }
     return r;
   }
 }

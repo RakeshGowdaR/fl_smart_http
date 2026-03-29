@@ -29,7 +29,7 @@
 /// );
 /// if (res.isSuccess) print(res.data); // User
 /// ```
-library fl_smart_http;
+library;
 
 // Core config & enums
 export 'src/config/fl_http_config.dart';
