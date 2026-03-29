@@ -31,19 +31,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Full `copyWith`** on `FlHttpConfig` for easy per-request or per-client overrides
 - **`FlResponse<T>`** — unified type-safe response with `data`, `rawBody`, `source`, `elapsed`, `expiresAt`
 
-### Changed
-- Renamed from `smart_cache_http` → `fl_smart_http`
-- `SmartRestCache` → `FlSmartHttp`
-- `SmartCacheConfig` → `FlHttpConfig`
-- `SmartResponse` → `FlResponse`
-- `CacheLogLevel` → `FlLogLevel`
-- Hive box name default: `'smart_cache_v1'` → `'fl_smart_http_v1'`
-- Replaced `crypto` package SHA-256 with `pointycastle` (already a dependency)
-- Replaced `mockito` with `mocktail` in dev dependencies (no code-gen required)
-
-### Removed
-- Removed `path_provider` dependency (unused)
-- Removed `crypto` dependency (replaced by `pointycastle`)
-- Removed `_FakeConfig` extension hack from internal client
-
 [1.0.0]: https://github.com/RakeshGowdaR/fl_smart_http/releases/tag/v1.0.0
