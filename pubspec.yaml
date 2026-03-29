@@ -1,0 +1,64 @@
+name: fl_smart_http
+description: >-
+  Flutter HTTP client with AES-256-GCM encrypted caching, offline support,
+  priority request queue, interceptors, retry back-off, rate limiting,
+  and DI support via IFlSmartHttp.
+version: 1.0.0
+homepage: https://github.com/RakeshGowdaR/fl_smart_http
+repository: https://github.com/RakeshGowdaR/fl_smart_http
+issue_tracker: https://github.com/RakeshGowdaR/fl_smart_http/issues
+
+# ── pub.dev discoverability ───────────────────────────────────────────────────
+# Up to 5 topics from https://pub.dev/topics
+topics:
+  - http
+  - networking
+  - caching
+  - encryption
+  - offline
+
+# ── Platform support ──────────────────────────────────────────────────────────
+# All Flutter platforms are supported.
+# Note: AES-256 cache encryption is silently disabled on web (no dart:isolate).
+platforms:
+  android:
+  ios:
+  macos:
+  linux:
+  windows:
+  web:
+
+# ── Screenshots ───────────────────────────────────────────────────────────────
+# Shown on the pub.dev package page (boosts documentation score).
+screenshots:
+  - description: >-
+      FlSmartHttp demo app — GET/POST/PUT/PATCH/DELETE, caching strategies,
+      queue status, offline indicator, and cancellation in action.
+    path: screenshots/demo.png
+
+# ── Funding ───────────────────────────────────────────────────────────────────
+funding:
+  - https://github.com/sponsors/RakeshGowdaR
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^6.0.5
+  # Encryption deps — required when FlHttpConfig.enableEncryption is true.
+  # These are regular dependencies (not optional) because pub.dev does not
+  # support conditional dependencies; they add ~350 KB to the app.
+  encrypt: ^5.0.3
+  pointycastle: ^3.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.0

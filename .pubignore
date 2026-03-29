@@ -1,0 +1,14 @@
+# Exclude build artefacts
+build/
+
+# Exclude planning/internal documents
+plan-*.md
+plan-*.prompt.md
+
+# Exclude editor config if present
+.idea/
+.vscode/
+*.iml
+
+# Exclude OS files
+.DS_Store

@@ -1,0 +1,63 @@
+Running `(cd /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/; TMPDIR=/var/folders/q6/twlvdvn93kv2n18yyg7z3ftm0000gn/T/ PATH=/opt/homebrew/opt/ffmpeg@7/bin:/Users/rakeshr/Library/Android/sdk/build-tools:/Users/rakeshr/Library/Android/sdk/platform-tools:/Users/rakeshr/Library/Android/sdk/tools/bin:/Users/rakeshr/Downloads/flutter/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin HOME=/Users/rakeshr /Users/rakeshr/Downloads/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/package_config.json /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/objective_c/9fb02c5622/hook.dill --config=/Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/objective_c/9fb02c5622/input.json )`.
+INFO: 2026-03-29 09:43:40.522562: Running `which clang`.
+
+INFO: 2026-03-29 09:43:40.544234: Running `/usr/bin/clang --version`.
+
+INFO: 2026-03-29 09:43:40.700104: Running `/usr/bin/clang --version`.
+
+INFO: 2026-03-29 09:43:40.728743: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/include/dart_api_dl.c -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-03-29 09:43:40.729267: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.c -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c.c.o
+
+INFO: 2026-03-29 09:43:40.729574: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/test/util.c -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/test/util.c.o
+
+INFO: 2026-03-29 09:43:40.729746: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/input_stream_adapter.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-03-29 09:43:40.729923: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c.m.o
+
+INFO: 2026-03-29 09:43:40.730202: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/observer.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/observer.m.o
+
+INFO: 2026-03-29 09:43:40.730400: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/ns_number.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/ns_number.m.o
+
+INFO: 2026-03-29 09:43:40.730574: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/protocol.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/protocol.m.o
+
+INFO: 2026-03-29 09:43:40.730734: Running: /usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 -x objective-c -fobjc-arc -c /Users/rakeshr/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c_bindings_generated.m -fpic -I src -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-03-29 09:43:40.870853: 
+INFO: 2026-03-29 09:43:40.870869: 
+INFO: 2026-03-29 09:43:40.870882: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-03-29 09:43:40.884398: 
+INFO: 2026-03-29 09:43:40.884470: 
+
+ts/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/test/util.c.o
+
+INFO: 2026-03-29 09:43:40.885669: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/observer.m.o
+
+INFO: 2026-03-29 09:43:40.887314: 
+INFO: 2026-03-29 09:43:40.887347: 
+INFO: 2026-03-29 09:43:40.887363: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/protocol.m.o
+
+INFO: 2026-03-29 09:43:41.187890: 
+INFO: 2026-03-29 09:43:41.187939: 
+INFO: 2026-03-29 09:43:41.187955: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/ns_number.m.o
+
+INFO: 2026-03-29 09:43:41.196260: 
+INFO: 2026-03-29 09:43:41.196309: 
+INFO: 2026-03-29 09:43:41.196325: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c.m.o
+
+INFO: 2026-03-29 09:43:41.200929: 
+INFO: 2026-03-29 09:43:41.200970: 
+
+ts/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-03-29 09:43:41.229197: 
+INFO: 2026-03-29 09:43:41.229227: 
+INFO: 2026-03-29 09:43:41.229239: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-03-29 09:43:41.229532: Running: /usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -target arm64-apple-darwin -mmacos-version-min=12 /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/include/dart_api_dl.c.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c.c.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/test/util.c.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/input_stream_adapter.m.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c.m.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/observer.m.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/ns_number.m.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/protocol.m.o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/obj/src/objective_c_bindings_generated.m.o -o /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/objective_c.dylib
+
+INFO: 2026-03-29 09:43:41.393364: 
+INFO: 2026-03-29 09:43:41.393452: 
+INFO: 2026-03-29 09:43:41.393467: Generated /Users/rakeshr/StudioProjects/fl_smart_http/.dart_tool/hooks_runner/shared/objective_c/build/9fb02c5622/objective_c.dylib
+
